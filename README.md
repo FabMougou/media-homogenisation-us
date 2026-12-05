@@ -30,6 +30,10 @@ Share of outlets and articles showing substantial overlap:
 
 The results suggest that a notable share of local outlets publish overlapping content, while most articles are still produced independently. Text reuse is judged the more concrete measure of homogenisation, except where semantic similarity is very close to 1.
 
+<img width="1289" height="447" alt="image" src="https://github.com/user-attachments/assets/f88edecb-3af5-4559-93e1-a5b475123069" />
+
+<img width="1289" height="447" alt="image" src="https://github.com/user-attachments/assets/022aa781-4be9-467d-8add-ab4cc1b97bb9" />
+
 ## Limitations
 
 - The embedding model reads only the first 256 tokens of each article.
